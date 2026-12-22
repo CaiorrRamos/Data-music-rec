@@ -17,12 +17,15 @@ O desenvolvimento seguiu uma abordagem iterativa: partimos de uma modelagem conc
 ### 1. Rascunho Conceitual (Arrows.app)
 Modelo idealizado inicialmente com nós `User`, `Song`, `Artist`, `Genre` e `Country`, além das interações `FOLLOW`, `Listened`, `Liked`, `CREATED` e `HAS_GENRE`.
 
-![Modelo Conceitual no Arrows.app](images/arrows-initial-model.png)
+
+
+<img src="Images/arrows-initial-model.png" alt="Modelo Conceitual no Arrows.app" width="700" />
+
 
 ### 2. Esquema Real Implementado (Neo4j Aura)
 Visualização gerada diretamente no Neo4j (`CALL db.schema.visualization()`), refletindo apenas os dados existentes e confiáveis no dataset:
 
-![Esquema Real no Neo4j Aura](images/neo4j-schema.png)
+<img src="Images/neo4j-schema.png" alt="Esquema Real no Neo4j Aura" width="700" />
 
 - **Nós:**
   - `User` (`userId` — único)
